@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/libffi/tree/libffi-27
+https://github.com/apple-oss-distributions/libffi/tree/libffi-40
 
 ## Updating Source
 

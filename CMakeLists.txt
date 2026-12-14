@@ -18,6 +18,7 @@ include_directories(${CMAKE_CURRENT_SOURCE_DIR}/include)
 
 set(ffi_SRCS
 	src/closures.c
+	src/tramp.c
 	# src/debug.c
 	# src/dlmalloc.c
 	src/java_raw_api.c
