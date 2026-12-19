@@ -61,6 +61,8 @@ if (TARGET_ARM64)
 	set(DYLIB_CURRENT_VERSION "1.0.0")
 
 	add_darling_library(ffi-trampolines SHARED src/aarch64/trampoline.S)
+	# An assembly-only target gets no link rule from CMake: the C linker front end links it.
+	set_target_properties(ffi-trampolines PROPERTIES LINKER_LANGUAGE C)
 	set_property(TARGET ffi-trampolines APPEND_STRING PROPERTY LINK_FLAGS
 		" -Wl,-allowable_client,! -Wl,-not_for_dyld_shared_cache -Wl,-no_compact_unwind")
 	make_fat(ffi-trampolines)
